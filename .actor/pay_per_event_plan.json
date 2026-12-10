@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "currency": "USD",
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "actor-start",
+      "title": "Actor Run Start",
+      "description": "Charged once when a SaaS & AI Statuspage Incident Radar run initializes.",
+      "priceUsd": 0.005,
+      "priceMicroUsd": 5000
+    },
+    {
+      "eventName": "vendor-status-checked",
+      "title": "Vendor Statuspage v2 Endpoints Checked",
+      "description": "Charged per vendor whose official public Statuspage v2 /api/v2/summary.json and /api/v2/incidents.json endpoints are queried.",
+      "priceUsd": 0.004,
+      "priceMicroUsd": 4000
+    },
+    {
+      "eventName": "incident-signal-emitted",
+      "title": "Scored Vendor Health & Incident Signal Emitted",
+      "description": "Charged per Zero-PII scrubbed, 0-100 scored vendor operational health and 30d incident cadence signal emitted.",
+      "priceUsd": 0.002,
+      "priceMicroUsd": 2000
+    }
+  ]
+}

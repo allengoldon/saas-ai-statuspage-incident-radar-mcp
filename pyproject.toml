@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saas-ai-statuspage-incident-radar-mcp"
+version = "0.1.0"
+description = "Zero-PII Cloud, AI & SaaS Statuspage v2 Outage, Degraded Component, 30-Day Incident Cadence & SLA Radar Apify Actor and Hosted/Stdio MCP Server."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "DevPulse Labs"}
+]
+keywords = [
+  "statuspage",
+  "outage-radar",
+  "incident-monitoring",
+  "sla",
+  "sre",
+  "cloud-status",
+  "ai-status",
+  "devops",
+  "mcp",
+  "apify"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: System :: Monitoring",
+  "Topic :: Internet :: WWW/HTTP"
+]
+dependencies = []
+
+[project.optional-dependencies]
+apify = ["apify>=2.0.0,<4.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp"
+Repository = "https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp"
+Issues = "https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp/issues"
+Catalog = "https://apify.com/devpulse_labs"
+
+[project.scripts]
+saas-ai-statuspage-incident-radar-mcp = "src.main:main"
+statuspage-incident-radar-mcp = "src.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

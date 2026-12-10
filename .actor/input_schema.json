@@ -1,0 +1,124 @@
+{
+  "title": "Official Cloud, AI & SaaS Statuspage Outage & SLA Radar Input",
+  "description": "Query official unauthenticated public JSON Statuspage v2 endpoints (/api/v2/summary.json and /api/v2/incidents.json) across curated Cloud/AI/DevOps/Payment vendors or validated custom HTTPS Statuspage URLs to compute 0-100 operational health, active incident severity, degraded components, 30d incident cadence, and estimated outage minutes.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "vendors": {
+      "title": "Curated Vendors (Slug or Alias)",
+      "type": "array",
+      "description": "List of curated vendor slugs (for example: github, cloudflare, openai, anthropic, vercel, supabase, sentry, twilio, atlassian, digitalocean, render, netlify, mongodb, snowflake, circleci, npm, pypi, discord, figma, launchdarkly, coinbase).",
+      "editor": "stringList",
+      "default": [
+        "github",
+        "cloudflare",
+        "openai",
+        "anthropic",
+        "vercel",
+        "supabase"
+      ],
+      "prefill": [
+        "github",
+        "cloudflare",
+        "openai",
+        "anthropic",
+        "vercel",
+        "supabase"
+      ]
+    },
+    "customStatuspageUrls": {
+      "title": "Custom Public Statuspage HTTPS URLs",
+      "type": "array",
+      "description": "Optional list of custom public HTTPS Statuspage v2 base URLs (for example: https://status.render.com). Strictly validated via DNS-pinned HTTPS SSRF checks blocking loopback, private, link-local, IMDS, and internal redirects.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": []
+    },
+    "allowCustomUrls": {
+      "title": "Allow Validated Custom Statuspage URLs",
+      "type": "boolean",
+      "description": "When true, customStatuspageUrls are validated via DNS-pinned HTTPS SSRF checks. Set false to restrict strictly to curated preset vendor hostnames.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "includeIncidentsHistory": {
+      "title": "Fetch Full 30-Day Incidents History (/api/v2/incidents.json)",
+      "type": "boolean",
+      "description": "Query /api/v2/incidents.json in addition to /api/v2/summary.json for 30-day incident cadence, MTTR, and estimated outage minutes.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "includeDegradedComponents": {
+      "title": "Include Degraded Component Details",
+      "type": "boolean",
+      "description": "Include detailed list of non-operational components (degraded_performance, partial_outage, major_outage, under_maintenance).",
+      "editor": "checkbox",
+      "default": true
+    },
+    "lookbackDays": {
+      "title": "Incident Cadence Lookback Window (Days)",
+      "type": "integer",
+      "description": "Number of days (1-90) used to compute incident cadence, MTTR, and estimated outage minutes.",
+      "editor": "number",
+      "minimum": 1,
+      "maximum": 90,
+      "default": 30
+    },
+    "sortBy": {
+      "title": "Result Sort Order",
+      "type": "string",
+      "description": "Sort vendor signals by risk_first (lowest health / active outages first), health_desc, outage_minutes_desc, incidents_30d_desc, or vendor_asc.",
+      "editor": "select",
+      "enum": [
+        "risk_first",
+        "health_desc",
+        "outage_minutes_desc",
+        "incidents_30d_desc",
+        "vendor_asc"
+      ],
+      "default": "risk_first"
+    },
+    "onlyDegradedOrActive": {
+      "title": "Filter Only Vendors With Active Degradation or Incidents",
+      "type": "boolean",
+      "description": "When true, emit only vendors currently experiencing degraded/outage status or active incidents.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "minHealthScore": {
+      "title": "Minimum Operational Health Score (0-100)",
+      "type": "integer",
+      "description": "Optional filter to only emit signals with operational_health_score >= minHealthScore.",
+      "editor": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 0
+    },
+    "maxVendors": {
+      "title": "Max Vendors to Check",
+      "type": "integer",
+      "description": "Maximum number of deduplicated vendors checked per run (1-30).",
+      "editor": "number",
+      "default": 15,
+      "prefill": 15,
+      "minimum": 1,
+      "maximum": 30
+    },
+    "userAgent": {
+      "title": "Custom Descriptive User-Agent",
+      "type": "string",
+      "description": "Optional descriptive User-Agent header for Statuspage v2 JSON requests.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "maxBudgetCents": {
+      "title": "Optional Budget Cap (USD Cents)",
+      "type": "integer",
+      "description": "Optional soft budget cap in US cents (for example: 25 means $0.25). Leave at 0 to inherit Apify platform spending limits.",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    }
+  },
+  "required": []
+}

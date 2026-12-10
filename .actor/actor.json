@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "saas-ai-statuspage-incident-radar-mcp",
+  "title": "Official Cloud, AI & SaaS Statuspage Outage & SLA Radar MCP",
+  "description": "Monitor real-time operational health (0-100), active incident severity, degraded components, 30-day incident cadence, and estimated outage minutes across major Cloud, AI, DevOps, and Payment Statuspage v2 vendors (GitHub, Cloudflare, OpenAI, Anthropic, Vercel, Supabase, Sentry, Twilio, Atlassian, DigitalOcean, Render, Coinbase, or validated custom HTTPS Statuspage URLs) with SAAS_INCIDENT_BRIEF.md generation, DNS-pinned HTTPS SSRF allowlist, Zero-PII scrubbing, and Hosted/Stdio MCP support.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
