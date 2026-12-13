@@ -62,7 +62,8 @@
       "editor": "number",
       "minimum": 1,
       "maximum": 90,
-      "default": 30
+      "default": 30,
+      "prefill": 30
     },
     "sortBy": {
       "title": "Result Sort Order",
@@ -76,7 +77,8 @@
         "incidents_30d_desc",
         "vendor_asc"
       ],
-      "default": "risk_first"
+      "default": "risk_first",
+      "prefill": "risk_first"
     },
     "onlyDegradedOrActive": {
       "title": "Filter Only Vendors With Active Degradation or Incidents",

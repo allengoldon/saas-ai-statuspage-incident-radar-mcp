@@ -13,5 +13,15 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "seoTitle": "Cloud, AI & SaaS Statuspage Outage & SLA MCP",
+  "seoDescription": "Zero-config MCP tracking real-time outages, 30-day incident cadence, and SLA health across OpenAI, Anthropic, GitHub, Cloudflare, and custom Statuspage feeds.",
+  "categories": [
+    "MCP_SERVER",
+    "DEVELOPER_TOOLS",
+    "AUTOMATION",
+    "AI"
+  ],
+  "readme": "../README.md",
+  "webServerMcpPath": "/mcp"
 }
