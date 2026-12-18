@@ -2,6 +2,12 @@
 
 Monitor real-time **operational health (`0–100`)**, **active incident severity**, **degraded components**, **30-day incident cadence**, and **estimated outage minutes / SLA %** across major **Cloud, AI, DevOps, SaaS, and Payment** vendors using strictly official unauthenticated public **Statuspage v2 JSON endpoints** (`/api/v2/summary.json` and `/api/v2/incidents.json`) — packaged as an **Apify Store Actor (Pay-Per-Event)**, zero-dependency Python CLI, and **Hosted/Stdio Model Context Protocol (MCP) Server** (`uvx` zero-clone ready).
 
+> **Run 24×7 Hosted or Upgrade Your Workflow:**
+> - **Run Hosted on Apify Store / Cloud MCP:** [Apify Store (`devpulse_labs/saas-ai-statuspage-incident-radar-mcp`)](https://apify.com/devpulse_labs/saas-ai-statuspage-incident-radar-mcp) · [One-Click Hosted MCP (`mcp.apify.com`)](https://mcp.apify.com/?actors=devpulse_labs/saas-ai-statuspage-incident-radar-mcp) · [GitHub Source](https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp)
+> - **Deliver Executive Multi-Provider SLA & LLM FinOps CFO Dossiers?** → [**AI Engineering FinOps & Provider SLA Control Pack ($39 Solo / $79 Team)**](https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack) · [**Live White-Label CFO Dossier Preview (`Cmd/Ctrl+P` → PDF)**](https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html)
+> - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
+> - **Free Browser Companion & CI Gate:** → [SaaS SLA & Statuspage Studio](https://allengoldon.github.io/saas-sla-statuspage-studio/) · [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate)
+
 Built for **SRE / platform engineering teams, AI agent reliability routers, incident response workflows, vendor SLA auditors, and DevOps dashboards** that need structured, machine-readable outage telemetry without scraping or API keys.
 
 ---
