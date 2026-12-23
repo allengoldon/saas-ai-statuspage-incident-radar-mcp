@@ -7,6 +7,7 @@ Monitor real-time **operational health (`0–100`)**, **active incident severity
 > - **Deliver Executive Multi-Provider SLA & LLM FinOps CFO Dossiers?** → [**AI Engineering FinOps & Provider SLA Control Pack ($39 Solo / $79 Team)**](https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack) · [**Live White-Label CFO Dossier Preview (`Cmd/Ctrl+P` → PDF)**](https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html)
 > - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
 > - **Free Browser Companion & CI Gate:** → [SaaS SLA & Statuspage Studio](https://allengoldon.github.io/saas-sla-statuspage-studio/) · [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate)
+> - **Read the 2026 Implementation Playbook:** → [**LLM API Pricing, Prompt Caching ROI & Multi-Provider SLA FinOps Guide**](https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html)
 
 Built for **SRE / platform engineering teams, AI agent reliability routers, incident response workflows, vendor SLA auditors, and DevOps dashboards** that need structured, machine-readable outage telemetry without scraping or API keys.
 
